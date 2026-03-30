@@ -1,0 +1,62 @@
+QUELIST:
+    Jumlah QUELIST: 
+    Data QUELIST terakhir sort DESC date:
+    Keterangan: Data terupdate
+
+STOCKCARD:
+    Jumlah STOCKCARD:
+    Data STOCKCARD terakhir sort DESC transcation_date:
+    Keterangan: Data tidak terupdate
+
+GOOD RECEIVE HEADER:
+    Jumlah GOOD RECEIVE HEADER:
+    Data GOOD RECEIVE HEADER sort DESC docket_date:
+    Keterangan: Data tidak terupdate
+
+GOOD RECEIVE DETAILS:
+    Jumlah GOOD RECEIVE DETAILS:
+    Data GOOD RECEIVE DETAILS sort DESC transcation_date:
+    Keterangan: Data tidak terupdate
+
+ANTRIAN ONLINE:
+    TANGGAL: 25-03-2026
+    Jumlah Total Antrian:
+    Jumlah Antrian Batal:
+    Jumlah Antrian Selesai:
+    Jumlah SEP:
+    Jumlah Selisih SEP:
+
+
+
+
+====================================
+LAPORAN MONITORING SISTEM ({today})
+====================================
+
+QUELIST:
+    Jumlah: {hasil_queuelist['jumlah_queuelist']}
+    Update Terakhir: {hasil_queuelist['waktu_terakhir_queuelist']}
+    Keterangan: {hasil_queuelist['keterangan_queuelist']}
+
+STOCKCARD:
+    Jumlah: {hasil_stock['jumlah_data_stockcard']}
+    Update Terakhir: {hasil_stock['waktu_terakhir_stockcard']}
+    Keterangan: {hasil_stock['keterangan_stockcard']}
+
+GOOD RECEIVE HEADER:
+    Jumlah: {hasil_goodreceiveheader['jumlah_data_goodreceiveheader']}
+    Update Terakhir: {hasil_goodreceiveheader['waktu_terakhir_goodreceiveheader']}
+    Keterangan: {hasil_goodreceiveheader['keterangan_goodreceiveheader']}
+
+GOOD RECEIVE DETAILS:
+    Jumlah: {hasil_goodreceivedetail['jumlah_data_goodreceivedetail']}  
+    Update Terakhir: {hasil_goodreceivedetail['waktu_terakhir_goodreceivedetail']} 
+    Keterangan: {hasil_goodreceivedetail['keterangan_goodreceivedetail']}
+
+ANTRIAN ONLINE:
+    Jumlah Total Antrian: {hasil_antrianonline['jumlah_data_antrian']}
+    Jumlah Antrian Batal: {hasil_antrianonline['jumlah_data_antrian_batal']}
+    Jumlah Antrian Selesai: {hasil_antrianonline['jumlah_data_antrian_selesai_dilayani']}
+    Jumlah SEP: {hasil_antrianonline['jumlah_data_sep']}
+    Jumlah Selisih SEP: {hasil_antrianonline['jumlah_data_sep_selisih']}
+====================================
